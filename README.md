@@ -20,7 +20,7 @@
 - بيع وقبض وطلبيات ومرتجعات، حتى بدون إنترنت.
 - مسح الباركود بالكاميرا.
 - طباعة حرارية ومشاركة الفاتورة PDF.
-- خط اليوم وكشف حساب كل زبون.
+- خط اليوم على الخريطة، وكشف حساب كل زبون.
 
 ### التنزيل
 
@@ -41,7 +41,7 @@ The salesperson's and driver's app of Nabd, van-sales software for wholesale dis
 - Sales, collections, orders and returns, even offline.
 - Barcode scanning with the camera.
 - Thermal printing and PDF invoices.
-- Today's route and each customer's statement.
+- Today's route on a map, and each customer's statement.
 
 ### Install
 
